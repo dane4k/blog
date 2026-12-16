@@ -1,0 +1,13 @@
+﻿[run]
+concurrency = greenlet,thread
+source =
+    app
+    api
+    core
+    db
+    models
+    schemas
+    services
+
+[report]
+show_missing = true
